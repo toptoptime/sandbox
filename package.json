@@ -1,0 +1,9 @@
+{
+  "name": "interview-ai",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --parallel -r dev",
+    "seed": "pnpm --filter @interview/db seed",
+    "setup": "pnpm install && pnpm seed"
+  }
+}
